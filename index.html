@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>SECRET.usb</title>
+<link rel="stylesheet" href="font/bizudgothic.css?v=20261223233444">
+<link rel="stylesheet" href="style.css?v=20261223233444">
+</head>
+<body>
+<div id="screen">
+  <canvas id="game" width="320" height="240"></canvas>
+  <canvas id="still" class="hidden" width="1280" height="960"></canvas>
+  <div id="dialog" class="hidden">
+    <div id="dialog-text"></div>
+    <div id="dialog-choices"></div>
+    <div id="dialog-next">▼</div>
+  </div>
+  <div id="overlay" class="hidden"></div>
+  <button id="log-button" type="button" class="hidden"></button>
+  <div id="log" class="hidden"><div id="log-list"></div><button id="log-close" type="button"></button></div>
+</div>
+<div id="pad">
+  <div class="dpad">
+    <button data-key="up">▲</button>
+    <button data-key="left">◀</button>
+    <button data-key="right">▶</button>
+    <button data-key="down">▼</button>
+  </div>
+  <button class="act" data-key="act">調べる</button>
+</div>
+<p id="tip" class="hidden"></p>
+<script src="js/data.js?v=20261223233444"></script>
+<script src="js/music.js?v=20261223233444"></script>
+<script src="js/audio.js?v=20261223233444"></script>
+<script src="js/movie.js?v=20261223233444"></script>
+<script src="js/game.js?v=20261223233444"></script>
+</body>
+</html>
